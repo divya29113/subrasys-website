@@ -1,46 +1,72 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 
 function Navbar() {
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const goToSection = (sectionId) => {
+    if (location.pathname !== "/") {
+      navigate(`/#${sectionId}`);
+      setTimeout(() => {
+        const el = document.getElementById(sectionId);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    } else {
+      const el = document.getElementById(sectionId);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  };
+
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <nav className="navbar navbar-expand-lg sub-navbar sticky-top">
       <div className="container">
-        <Link className="navbar-brand fw-bold" to="/">
+        <Link className="navbar-brand sub-brand" to="/">
           SUBRASYS
         </Link>
 
         <button
-          className="navbar-toggler"
+          className="navbar-toggler border-0 shadow-none"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
         >
-          <span className="navbar-toggler-icon"></span>
+          <span className="navbar-toggler-icon navbar-dark"></span>
         </button>
 
         <div className="collapse navbar-collapse" id="navbarNav">
-          <ul className="navbar-nav ms-auto">
+          <ul className="navbar-nav ms-auto align-items-lg-center gap-lg-2">
             <li className="nav-item">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link sub-nav-link" to="/">
                 Home
               </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" to="/about">
+              <Link className="nav-link sub-nav-link" to="/about">
                 About
               </Link>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#programs">
+              <button
+                className="nav-link sub-nav-link nav-btn-link"
+                onClick={() => goToSection("programs")}
+              >
                 Programs
-              </a>
+              </button>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#contact">
+              <button
+                className="nav-link sub-nav-link nav-btn-link sub-contact-btn"
+                onClick={() => goToSection("contact")}
+              >
                 Contact
-              </a>
+              </button>
             </li>
           </ul>
         </div>
