@@ -1,0 +1,277 @@
+.hero-section {
+  background: var(--bg-hero);
+  min-height: calc(100vh - 88px);
+  padding: 70px 0 85px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 4.4rem;
+  line-height: 0.98;
+  font-weight: 800;
+  color: var(--brand-strong);
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+
+.hero-text {
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+  max-width: 590px;
+  margin-bottom: 34px;
+}
+
+.hero-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.hero-btn-size {
+  padding: 14px 30px;
+  border-radius: 10px;
+  min-width: 185px;
+}
+
+.explore-btn {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-soft);
+  font-weight: 600;
+}
+
+.explore-btn:hover {
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.hero-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: var(--shadow-hero);
+}
+
+/* SERVICES SECTION */
+.services-section {
+  background: var(--bg-main);
+  padding: 90px 0 110px;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.services-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 14px;
+}
+
+.services-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.service-card-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.service-card-desc {
+  color: var(--text-soft);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.service-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-point {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--text-main);
+  font-size: 1rem;
+}
+
+.service-check {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #7c3aed;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7c3aed;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* WHY CHOOSE SUBRASYS */
+.why-subrasys-section {
+  background: #f5f4fb;
+  padding: 80px 0 90px;
+}
+
+.why-subrasys-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.why-subrasys-title {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 14px;
+}
+
+.why-subrasys-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.feature-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px 24px;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.feature-desc {
+  color: var(--text-soft);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* STATS SECTION */
+.stats-gradient-section {
+  background: linear-gradient(90deg, #7c3aed, #3b82f6, #7c3aed);
+  padding: 90px 0;
+}
+
+.stats-value {
+  color: #ffffff;
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.stats-label {
+  color: #f3f4f6;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-image {
+    height: 340px;
+  }
+
+  .services-title,
+  .why-subrasys-title {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: auto;
+    padding: 70px 0;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+    line-height: 1.15;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    height: 260px;
+  }
+
+  .services-title,
+  .why-subrasys-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-btn-size {
+    width: 100%;
+  }
+
+  .stats-value {
+    font-size: 2.5rem;
+  }
+}

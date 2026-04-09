@@ -1,3 +1,5 @@
+import "./home.css";
+
 function HeroSection() {
   return (
     <section className="hero-section d-flex align-items-center">
@@ -16,7 +18,7 @@ function HeroSection() {
               we're your trusted technology partner.
             </p>
 
-            <div className="d-flex flex-wrap gap-3">
+            <div className="hero-btn-group">
               <button className="btn proposal-btn hero-btn-size">
                 Get Proposal
               </button>
