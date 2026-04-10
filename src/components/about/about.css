@@ -1,0 +1,225 @@
+/* ABOUT HERO */
+.about-hero-section {
+  background: var(--bg-hero);
+  padding: 120px 0 130px;
+  text-align: center;
+}
+
+.about-badge {
+  display: inline-block;
+  background: var(--accent-grad);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-main-title {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-main-text {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* MISSION & VISION */
+.mission-vision-section {
+  background: var(--bg-main);
+  padding: 90px 0 110px;
+}
+
+.mission-icon-box,
+.vision-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6, #7c3aed);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.mission-title,
+.vision-title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 18px;
+}
+
+.mission-text,
+.vision-text {
+  font-size: 1.05rem;
+  color: var(--text-soft);
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+/* CORE VALUES */
+.core-values-section {
+  background: #f8f9fc;
+  padding: 90px 0 110px;
+}
+
+/* TEAM */
+.team-section {
+  background: var(--bg-main);
+  padding: 90px 0 110px;
+}
+
+/* ABOUT STATS */
+.about-stats-section {
+  background: #f3f6ff;
+  padding: 90px 0 110px;
+}
+
+/* COMMON TITLE */
+.about-section-title {
+  font-size: 3.3rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.about-section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* CARDS */
+.value-card,
+.team-card,
+.about-stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.value-card {
+  padding: 24px;
+  height: 100%;
+}
+
+.team-card {
+  padding: 28px;
+  text-align: center;
+  height: 100%;
+}
+
+.about-stat-card {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* ICONS & TEXT */
+.value-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.value-title,
+.team-role {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.value-desc,
+.team-desc {
+  color: var(--text-soft);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* TEAM */
+.team-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 2rem;
+  color: #7c3aed;
+}
+
+.team-name {
+  color: #7c3aed;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* STATS */
+.about-stat-value {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #7c3aed;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.about-stat-label {
+  color: var(--text-soft);
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .about-main-title {
+    font-size: 3rem;
+  }
+
+  .about-section-title {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-main-title {
+    font-size: 2.4rem;
+  }
+
+  .about-main-text {
+    font-size: 1rem;
+  }
+
+  .about-section-title {
+    font-size: 1.8rem;
+  }
+
+  .about-stat-value {
+    font-size: 2.5rem;
+  }
+}

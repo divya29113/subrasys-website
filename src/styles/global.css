@@ -1,5 +1,12 @@
-:root { ... }
-[data-theme="dark"] { ... }
+:root {
+  --bg-main: #ffffff;
+  --text-main: #111827;
+}
+
+[data-theme="dark"] {
+  --bg-main: #0f172a;
+  --text-main: #f3f4f6;
+}
 
 * {
   box-sizing: border-box;
@@ -14,13 +21,4 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: var(--bg-main);
   color: var(--text-main);
-}
-
-a {
-  text-decoration: none;
-}
-
-button {
-  border: none;
-  outline: none;
 }

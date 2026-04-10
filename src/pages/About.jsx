@@ -1,4 +1,4 @@
-
+import "../components/about/about.css";
 import AboutHeroSection from "../components/about/AboutHeroSection";
 import MissionVisionSection from "../components/about/MissionVisionSection";
 import CoreValuesSection from "../components/common/CoreValuesSection";

@@ -1,4 +1,5 @@
 import { NavLink } from "react-router-dom";
+import "./navbar.css";
 
 function Navbar({ darkMode, setDarkMode }) {
   const getNavClass = ({ isActive }) =>
