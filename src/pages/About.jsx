@@ -4,7 +4,7 @@ import MissionVisionSection from "../components/about/MissionVisionSection";
 import CoreValuesSection from "../components/common/CoreValuesSection";
 import TeamSection from "../components/about/TeamSection";
 import AboutStatsSection from "../components/about/AboutStatsSection";
-import FinalCtaSection from "../components/common/FinalCtaSection";
+
 
 function About() {
   return (
@@ -16,7 +16,7 @@ function About() {
       <CoreValuesSection />
       <TeamSection />
       <AboutStatsSection />
-      <FinalCtaSection />
+      
 
       
     </>

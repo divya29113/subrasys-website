@@ -1,11 +1,49 @@
 :root {
   --bg-main: #ffffff;
+  --bg-soft: #f8f9ff;
+  --bg-hero: #f3f2fb;
+  --bg-navbar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-footer: #ffffff;
+
   --text-main: #111827;
+  --text-soft: #5b6472;
+  --text-nav: #3f4754;
+
+  --brand: #5b5cf0;
+  --brand-strong: #6a4df4;
+  --accent-grad: linear-gradient(90deg, #7c3aed, #3b82f6);
+
+  --border: #e9e9ef;
+  --border-soft: #d8dce8;
+
+  --shadow-soft: 0 10px 24px rgba(31, 41, 55, 0.06);
+  --shadow-card: 0 14px 30px rgba(31, 41, 55, 0.05);
+  --shadow-hero: 0 14px 28px rgba(0, 0, 0, 0.12);
 }
 
 [data-theme="dark"] {
   --bg-main: #0f172a;
+  --bg-soft: #111827;
+  --bg-hero: #131c31;
+  --bg-navbar: #0b1220;
+  --bg-card: #172033;
+  --bg-footer: #08101d;
+
   --text-main: #f3f4f6;
+  --text-soft: #cbd5e1;
+  --text-nav: #e5e7eb;
+
+  --brand: #8b7cff;
+  --brand-strong: #8b7cff;
+  --accent-grad: linear-gradient(90deg, #8b5cf6, #3b82f6);
+
+  --border: #243045;
+  --border-soft: #334155;
+
+  --shadow-soft: 0 10px 24px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 14px 30px rgba(0, 0, 0, 0.24);
+  --shadow-hero: 0 14px 28px rgba(0, 0, 0, 0.34);
 }
 
 * {
@@ -21,4 +59,13 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: var(--bg-main);
   color: var(--text-main);
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  outline: none;
 }

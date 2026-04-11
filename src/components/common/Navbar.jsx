@@ -8,7 +8,6 @@ function Navbar({ darkMode, setDarkMode }) {
   return (
     <nav className="navbar navbar-expand-lg sub-navbar">
       <div className="container">
-        {/* Logo */}
         <NavLink
           className="navbar-brand d-flex align-items-center gap-2 sub-brand"
           to="/"
@@ -17,7 +16,6 @@ function Navbar({ darkMode, setDarkMode }) {
           SUBRASYS
         </NavLink>
 
-        {/* Mobile Toggle */}
         <button
           className="navbar-toggler sub-toggler"
           type="button"
@@ -30,7 +28,6 @@ function Navbar({ darkMode, setDarkMode }) {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        {/* Navbar Links */}
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav mx-auto align-items-lg-center gap-lg-3">
             <li className="nav-item">
@@ -46,37 +43,36 @@ function Navbar({ darkMode, setDarkMode }) {
             </li>
 
             <li className="nav-item">
-              <a className="nav-link sub-nav-link" href="#">
+              <NavLink to="/services" className={getNavClass}>
                 Services
-              </a>
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link sub-nav-link" href="#">
+              <NavLink to="/courses" className={getNavClass}>
                 Courses
-              </a>
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link sub-nav-link" href="#">
+              <NavLink to="/careers" className={getNavClass}>
                 Careers
-              </a>
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link sub-nav-link" href="#">
+              <NavLink to="/portfolio" className={getNavClass}>
                 Portfolio
-              </a>
+              </NavLink>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link sub-nav-link" href="#contact">
+              <NavLink to="/contact" className={getNavClass}>
                 Contact
-              </a>
+              </NavLink>
             </li>
           </ul>
 
-          {/* Right Side */}
           <div className="d-flex align-items-center gap-3 mt-3 mt-lg-0">
             <button
               onClick={() => setDarkMode(!darkMode)}
